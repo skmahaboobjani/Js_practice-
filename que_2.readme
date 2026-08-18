@@ -1,0 +1,46 @@
+ OBJECT-RELATED JAVASCRIPT QUESTIONS
+
+1. Flatten a nested object.
+2. Convert a flat object into a nested object.
+3. Deep clone an object.
+4. Shallow clone an object.
+5. Merge two objects without modifying the originals.
+6. Find duplicate values in an object.
+7. Find the key with the highest value.
+8. Sort an object by its values.
+9. Convert an object into an array of key-value pairs.
+10. Convert an array of key-value pairs into an object.
+11. Group an array of objects by a property.
+12. Remove duplicate objects based on a property.
+13. Count the frequency of each property value in an array of objects.
+14. Find the object with the maximum/minimum value for a property.
+15. Get a nested object value using a string path like "a.b.c".
+16. Set a nested object value using a string path like "a.b.c".
+17. Check whether two objects are deeply equal.
+18. Remove a property from an object without modifying the original object.
+19. Create a new object by swapping keys and values.
+20. Implement a function to pick specific properties from an object.
+
+
+ARRAY-RELATED JAVASCRIPT QUESTIONS
+
+1. Remove duplicate values from an array.
+2. Find duplicate values in an array.
+3. Flatten a nested array.
+4. Implement your own map().
+5. Implement your own filter().
+6. Implement your own reduce().
+7. Implement your own forEach().
+8. Implement your own find().
+9. Implement your own some().
+10. Implement your own every().
+11. Implement your own includes().
+12. Implement your own flat().
+13. Group array elements based on a condition.
+14. Find the frequency of each element in an array.
+15. Sort an array of objects by a property.
+16. Remove duplicate objects from an array.
+17. Merge two arrays and remove duplicates.
+18. Convert an array of objects into an object using reduce().
+19. Split an array into chunks of a given size.
+20. Rotate an array left/right by k positions.

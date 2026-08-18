@@ -1,0 +1,20 @@
+1. Flatten a nested object.
+2. Deep clone an object.
+3. Implement your own map().
+4. Implement your own filter().
+5. Implement your own reduce().
+6. Implement your own forEach().
+7. Implement your own flat().
+8. Group an array of objects by a property.
+9. Remove duplicate objects based on a property.
+10. Implement debounce.
+11. Implement throttle.
+12. Implement memoization.
+13. Implement a once() function.
+14. Create a counter using closures.
+15. Implement function currying.
+16. Implement custom call(), apply(), and bind().
+17. Implement Promise.all().
+18. Implement a retry mechanism for a failed Promise/API call.
+19. Implement an Event Emitter with on(), emit(), and off().
+20. Implement a caching function with expiration.
